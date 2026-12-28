@@ -1,0 +1,352 @@
+Timeout (0:07:00)!
+Thread 0x00002c14 (most recent call first):
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\builder\_lxml.py", line 494 in feed
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\__init__.py", line 666 in _feed
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\__init__.py", line 476 in __init__
+  File "D:\College contacts\collect_full.py", line 15 in page
+  File "D:\College contacts\collect_full.py", line 57 in fetch
+  File "D:\College contacts\collect_full.py", line 178 in group
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 83 in _worker
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 982 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1045 in _bootstrap_inner
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1002 in _bootstrap
+
+Thread 0x00007fa4 (most recent call first):
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\socket.py", line 232 in __init__
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\connection.py", line 64 in create_connection
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 239 in _new_conn
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 827 in connect
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 1125 in _validate_conn
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 470 in _make_request
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 793 in urlopen
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 696 in send
+  File "D:\College contacts\collect_contacts.py", line 55 in send
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 784 in send
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 651 in request
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 671 in get
+  File "D:\College contacts\collect_contacts.py", line 58 in get
+  File "D:\College contacts\collect_full.py", line 55 in fetch
+  File "D:\College contacts\collect_full.py", line 178 in group
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 83 in _worker
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 982 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1045 in _bootstrap_inner
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1002 in _bootstrap
+
+Thread 0x00007768 (most recent call first):
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 1379 in do_handshake
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 1108 in _create
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 517 in wrap_socket
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\ssl_.py", line 481 in _ssl_wrap_socket_impl
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\ssl_.py", line 437 in ssl_wrap_socket
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 1080 in _ssl_wrap_socket_and_match_hostname
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 878 in connect
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 1125 in _validate_conn
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 470 in _make_request
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 793 in urlopen
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 696 in send
+  File "D:\College contacts\collect_contacts.py", line 55 in send
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 784 in send
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 651 in request
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 671 in get
+  File "D:\College contacts\collect_contacts.py", line 58 in get
+  File "D:\College contacts\collect_full.py", line 55 in fetch
+  File "D:\College contacts\collect_full.py", line 178 in group
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 83 in _worker
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 982 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1045 in _bootstrap_inner
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1002 in _bootstrap
+
+Thread 0x00007124 (most recent call first):
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\builder\_lxml.py", line 494 in feed
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\__init__.py", line 666 in _feed
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\__init__.py", line 476 in __init__
+  File "D:\College contacts\collect_full.py", line 15 in page
+  File "D:\College contacts\collect_full.py", line 57 in fetch
+  File "D:\College contacts\collect_full.py", line 178 in group
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 83 in _worker
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 982 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1045 in _bootstrap_inner
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1002 in _bootstrap
+
+Thread 0x0000787c (most recent call first):
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\builder\_lxml.py", line 494 in feed
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\__init__.py", line 666 in _feed
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\__init__.py", line 476 in __init__
+  File "D:\College contacts\collect_full.py", line 15 in page
+  File "D:\College contacts\collect_full.py", line 57 in fetch
+  File "D:\College contacts\collect_full.py", line 178 in group
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 83 in _worker
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 982 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1045 in _bootstrap_inner
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1002 in _bootstrap
+
+Thread 0x00007a28 (most recent call first):
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\builder\_lxml.py", line 494 in feed
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\__init__.py", line 666 in _feed
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\__init__.py", line 476 in __init__
+  File "D:\College contacts\collect_full.py", line 15 in page
+  File "D:\College contacts\collect_full.py", line 57 in fetch
+  File "D:\College contacts\collect_full.py", line 178 in group
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 83 in _worker
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 982 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1045 in _bootstrap_inner
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1002 in _bootstrap
+
+Thread 0x000060f4 (most recent call first):
+  File "D:\College contacts\collect_full.py", line 97 in courses
+  File "D:\College contacts\collect_full.py", line 167 in extract
+  File "D:\College contacts\collect_full.py", line 180 in group
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 83 in _worker
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 982 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1045 in _bootstrap_inner
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1002 in _bootstrap
+
+Thread 0x000085b8 (most recent call first):
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\builder\_lxml.py", line 494 in feed
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\__init__.py", line 666 in _feed
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\__init__.py", line 476 in __init__
+  File "D:\College contacts\collect_full.py", line 15 in page
+  File "D:\College contacts\collect_full.py", line 42 in fetch
+  File "D:\College contacts\collect_full.py", line 178 in group
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 83 in _worker
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 982 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1045 in _bootstrap_inner
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1002 in _bootstrap
+
+Thread 0x00003264 (most recent call first):
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\builder\_lxml.py", line 494 in feed
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\__init__.py", line 666 in _feed
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\__init__.py", line 476 in __init__
+  File "D:\College contacts\collect_full.py", line 15 in page
+  File "D:\College contacts\collect_full.py", line 57 in fetch
+  File "D:\College contacts\collect_full.py", line 178 in group
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 83 in _worker
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 982 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1045 in _bootstrap_inner
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1002 in _bootstrap
+
+Thread 0x00003ed4 (most recent call first):
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\builder\_lxml.py", line 494 in feed
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\__init__.py", line 666 in _feed
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\__init__.py", line 476 in __init__
+  File "D:\College contacts\collect_full.py", line 15 in page
+  File "D:\College contacts\collect_full.py", line 57 in fetch
+  File "D:\College contacts\collect_full.py", line 178 in group
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 83 in _worker
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 982 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1045 in _bootstrap_inner
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1002 in _bootstrap
+
+Thread 0x0000307c (most recent call first):
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\builder\_lxml.py", line 494 in feed
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\__init__.py", line 666 in _feed
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\__init__.py", line 476 in __init__
+  File "D:\College contacts\collect_full.py", line 15 in page
+  File "D:\College contacts\collect_full.py", line 57 in fetch
+  File "D:\College contacts\collect_full.py", line 178 in group
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 83 in _worker
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 982 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1045 in _bootstrap_inner
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1002 in _bootstrap
+
+Thread 0x00006b30 (most recent call first):
+  File "<frozen genericpath>", line 19 in exists
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\utils.py", line 252 in get_netrc_auth
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 330 in rebuild_auth
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 273 in resolve_redirects
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 805 in <listcomp>
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 805 in send
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 651 in request
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 671 in get
+  File "D:\College contacts\collect_contacts.py", line 58 in get
+  File "D:\College contacts\collect_full.py", line 34 in fetch
+  File "D:\College contacts\collect_full.py", line 178 in group
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 83 in _worker
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 982 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1045 in _bootstrap_inner
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1002 in _bootstrap
+
+Thread 0x00002890 (most recent call first):
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\builder\_lxml.py", line 494 in feed
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\__init__.py", line 666 in _feed
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\__init__.py", line 476 in __init__
+  File "D:\College contacts\collect_full.py", line 15 in page
+  File "D:\College contacts\collect_full.py", line 57 in fetch
+  File "D:\College contacts\collect_full.py", line 178 in group
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 83 in _worker
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 982 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1045 in _bootstrap_inner
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1002 in _bootstrap
+
+Thread 0x00001494 (most recent call first):
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\re\__init__.py", line 178 in sub
+  File "D:\College contacts\collect_full.py", line 95 in courses
+  File "D:\College contacts\collect_full.py", line 167 in extract
+  File "D:\College contacts\collect_full.py", line 180 in group
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 83 in _worker
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 982 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1045 in _bootstrap_inner
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1002 in _bootstrap
+
+Thread 0x00005188 (most recent call first):
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\socket.py", line 962 in getaddrinfo
+  File "D:\College contacts\collect_contacts.py", line 53 in send
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 784 in send
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 651 in request
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 671 in get
+  File "D:\College contacts\collect_contacts.py", line 58 in get
+  File "D:\College contacts\collect_full.py", line 31 in fetch
+  File "D:\College contacts\collect_full.py", line 178 in group
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 83 in _worker
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 982 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1045 in _bootstrap_inner
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1002 in _bootstrap
+
+Thread 0x00001ffc (most recent call first):
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\builder\_lxml.py", line 494 in feed
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\__init__.py", line 666 in _feed
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\__init__.py", line 476 in __init__
+  File "D:\College contacts\collect_full.py", line 15 in page
+  File "D:\College contacts\collect_full.py", line 42 in fetch
+  File "D:\College contacts\collect_full.py", line 178 in group
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 83 in _worker
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 982 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1045 in _bootstrap_inner
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1002 in _bootstrap
+
+Thread 0x0000735c (most recent call first):
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\builder\_lxml.py", line 494 in feed
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\__init__.py", line 666 in _feed
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\__init__.py", line 476 in __init__
+  File "D:\College contacts\collect_full.py", line 15 in page
+  File "D:\College contacts\collect_full.py", line 57 in fetch
+  File "D:\College contacts\collect_full.py", line 178 in group
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 83 in _worker
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 982 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1045 in _bootstrap_inner
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1002 in _bootstrap
+
+Thread 0x00007b88 (most recent call first):
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 1167 in read
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 1311 in recv_into
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\socket.py", line 706 in readinto
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 631 in _safe_read
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\response.py", line 1403 in _handle_chunk
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\response.py", line 1463 in read_chunked
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\response.py", line 1284 in stream
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\models.py", line 937 in generate
+  File "D:\College contacts\collect_contacts.py", line 59 in get
+  File "D:\College contacts\collect_full.py", line 55 in fetch
+  File "D:\College contacts\collect_full.py", line 178 in group
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 83 in _worker
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 982 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1045 in _bootstrap_inner
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1002 in _bootstrap
+
+Thread 0x00006bf4 (most recent call first):
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\builder\_lxml.py", line 494 in feed
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\__init__.py", line 666 in _feed
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\__init__.py", line 476 in __init__
+  File "D:\College contacts\collect_full.py", line 15 in page
+  File "D:\College contacts\collect_full.py", line 57 in fetch
+  File "D:\College contacts\collect_full.py", line 178 in group
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 83 in _worker
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 982 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1045 in _bootstrap_inner
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1002 in _bootstrap
+
+Thread 0x00007ff8 (most recent call first):
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 1099 in _create
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 517 in wrap_socket
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\ssl_.py", line 481 in _ssl_wrap_socket_impl
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\ssl_.py", line 437 in ssl_wrap_socket
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 1080 in _ssl_wrap_socket_and_match_hostname
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 878 in connect
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 1125 in _validate_conn
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 470 in _make_request
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 793 in urlopen
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 696 in send
+  File "D:\College contacts\collect_contacts.py", line 55 in send
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 784 in send
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 651 in request
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 671 in get
+  File "D:\College contacts\collect_contacts.py", line 58 in get
+  File "D:\College contacts\collect_full.py", line 31 in fetch
+  File "D:\College contacts\collect_full.py", line 178 in group
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 83 in _worker
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 982 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1045 in _bootstrap_inner
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1002 in _bootstrap
+
+Thread 0x00006240 (most recent call first):
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 1381 in do_handshake
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 1108 in _create
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 517 in wrap_socket
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\ssl_.py", line 481 in _ssl_wrap_socket_impl
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\ssl_.py", line 437 in ssl_wrap_socket
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 1080 in _ssl_wrap_socket_and_match_hostname
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 878 in connect
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 1125 in _validate_conn
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 470 in _make_request
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 793 in urlopen
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 696 in send
+  File "D:\College contacts\collect_contacts.py", line 55 in send
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 784 in send
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 651 in request
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 671 in get
+  File "D:\College contacts\collect_contacts.py", line 58 in get
+  File "D:\College contacts\collect_full.py", line 31 in fetch
+  File "D:\College contacts\collect_full.py", line 178 in group
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 83 in _worker
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 982 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1045 in _bootstrap_inner
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1002 in _bootstrap
+
+Thread 0x000074b0 (most recent call first):
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\connection.py", line 73 in create_connection
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 239 in _new_conn
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 827 in connect
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 1125 in _validate_conn
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 470 in _make_request
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 793 in urlopen
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 696 in send
+  File "D:\College contacts\collect_contacts.py", line 55 in send
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 784 in send
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 651 in request
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 671 in get
+  File "D:\College contacts\collect_contacts.py", line 58 in get
+  File "D:\College contacts\collect_full.py", line 31 in fetch
+  File "D:\College contacts\collect_full.py", line 178 in group
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 83 in _worker
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 982 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1045 in _bootstrap_inner
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1002 in _bootstrap
+
+Thread 0x00008164 (most recent call first):
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 327 in wait
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 629 in wait
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 305 in wait
+  File "D:\College contacts\collect_full.py", line 213 in main
+  File "D:\College contacts\collect_full.py", line 220 in <module>

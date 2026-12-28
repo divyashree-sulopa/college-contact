@@ -1,0 +1,47 @@
+Timeout (0:07:00)!
+Thread 0x0000844c (most recent call first):
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\builder\_lxml.py", line 494 in feed
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\__init__.py", line 666 in _feed
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\__init__.py", line 476 in __init__
+  File "D:\College contacts\collect_full.py", line 15 in page
+  File "D:\College contacts\collect_full.py", line 57 in fetch
+  File "D:\College contacts\collect_full.py", line 178 in group
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 83 in _worker
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 982 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1045 in _bootstrap_inner
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1002 in _bootstrap
+
+Thread 0x000082f4 (most recent call first):
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\builder\_lxml.py", line 494 in feed
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\__init__.py", line 666 in _feed
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\bs4\__init__.py", line 476 in __init__
+  File "D:\College contacts\collect_full.py", line 15 in page
+  File "D:\College contacts\collect_full.py", line 57 in fetch
+  File "D:\College contacts\collect_full.py", line 178 in group
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 83 in _worker
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 982 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1045 in _bootstrap_inner
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1002 in _bootstrap
+
+Thread 0x00008bc0 (most recent call first):
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\response.py", line 174 in decompress
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\response.py", line 665 in _decode
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\response.py", line 1464 in read_chunked
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\response.py", line 1284 in stream
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\models.py", line 937 in generate
+  File "D:\College contacts\collect_contacts.py", line 59 in get
+  File "D:\College contacts\collect_full.py", line 55 in fetch
+  File "D:\College contacts\collect_full.py", line 178 in group
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 83 in _worker
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 982 in run
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1045 in _bootstrap_inner
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1002 in _bootstrap
+
+Thread 0x00001d14 (most recent call first):
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\socket.py", line 962 in getaddrinfo
+  File "D:\College contacts\collect_contacts.py", line 53 in send
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 784 in send
+  File "C:\Users\team\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py"

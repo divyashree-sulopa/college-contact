@@ -1,0 +1,16 @@
+24 Dec 19:15 waiting for the main run, its retry stage and the AICTE websites
+24 Dec 22:57 waiting for the main run, its retry stage and the AICTE websites
+25 Dec 00:28 15548 dead addresses, 4310 without a website, 19858 to look for
+25 Dec 00:33 398/19858 tried, 10 websites found
+25 Dec 00:38 874/19858 tried, 35 websites found
+25 Dec 00:43 1281/19858 tried, 64 websites found
+25 Dec 00:48 1801/19858 tried, 119 websites found
+25 Dec 00:53 2464/19858 tried, 156 websites found
+25 Dec 00:58 3075/19858 tried, 213 websites found
+25 Dec 22:57 3226/19858 tried, 222 websites found
+25 Dec 23:02 8294/19858 tried, 246 websites found
+25 Dec 23:02 search finished: 19858 tried, 246 found
+25 Dec 23:03 websites visited: finished 246/246 in 1s 
+25 Dec 23:03 second try in Chrome: finished 0, 0 now have a contact, 2s 
+25 Dec 23:03 combined Excel: 25719 colleges {'india': 21037, 'both': 3324, 'aicte, phone already in the file': 261, 'aicte': 1097} with courses 21276 shortlisted 3363 autonomous 460
+25 Dec 23:03 FREE STEPS COMPLETE

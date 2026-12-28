@@ -1,0 +1,78 @@
+24 Dec 15:23 workflow started, stage 1: normal read
+24 Dec 15:29 Excel: 
+24 Dec 15:32 Excel: 6706 of 54617 colleges visited
+24 Dec 15:35 workflow started, stage 1: normal read
+24 Dec 15:38 Excel: OPEN: close the workbook in Excel so it can be updated
+24 Dec 15:42 Excel: 7663 of 54617 colleges visited
+24 Dec 15:49 workflow started, stage 1: normal read
+24 Dec 15:53 Excel: 9038 of 54617 colleges visited
+24 Dec 16:00 Excel: 10053 of 54617 colleges visited
+24 Dec 16:06 Excel: 11145 of 54617 colleges visited
+24 Dec 16:13 Excel: 12180 of 54617 colleges visited
+24 Dec 16:22 Excel: 13178 of 54617 colleges visited
+24 Dec 16:33 Excel: 14200 of 54617 colleges visited
+24 Dec 16:44 Excel: 15276 of 54617 colleges visited
+24 Dec 16:52 Excel: 16065 of 54617 colleges visited
+24 Dec 16:52 STOPPED EARLY, run again to continue
+24 Dec 16:56 workflow started, stage 1: normal read
+24 Dec 16:58 Excel: 16157 of 54617 colleges visited
+24 Dec 17:02 Excel: 17505 of 54617 colleges visited
+24 Dec 17:06 Excel: 18565 of 54617 colleges visited
+24 Dec 17:10 Excel: 19568 of 54617 colleges visited
+24 Dec 17:13 Excel: 20618 of 54617 colleges visited
+24 Dec 17:16 Excel: 21601 of 54617 colleges visited
+24 Dec 17:20 Excel: 22685 of 54617 colleges visited
+24 Dec 17:25 Excel: 23759 of 54617 colleges visited
+24 Dec 17:32 Excel: 24897 of 54617 colleges visited
+24 Dec 18:16 workflow started, stage 1: normal read
+24 Dec 18:18 Excel: 25621 of 54617 colleges visited
+24 Dec 18:23 Excel: 26952 of 54617 colleges visited
+24 Dec 18:26 Excel: 28065 of 54617 colleges visited
+24 Dec 18:30 Excel: 29330 of 54617 colleges visited
+24 Dec 18:33 Excel: 30476 of 54617 colleges visited
+24 Dec 18:36 Excel: 31610 of 54617 colleges visited
+24 Dec 18:39 Excel: 32661 of 54617 colleges visited
+24 Dec 18:42 Excel: 33894 of 54617 colleges visited
+24 Dec 18:45 Excel: 35022 of 54617 colleges visited
+24 Dec 18:48 Excel: 36152 of 54617 colleges visited
+24 Dec 18:51 Excel: 37239 of 54617 colleges visited
+24 Dec 18:54 Excel: 38314 of 54617 colleges visited
+24 Dec 18:57 Excel: 39425 of 54617 colleges visited
+24 Dec 19:00 Excel: 40490 of 54617 colleges visited
+24 Dec 19:05 Excel: 41736 of 54617 colleges visited
+24 Dec 19:09 Excel: 42883 of 54617 colleges visited
+24 Dec 19:13 Excel: 44113 of 54617 colleges visited
+24 Dec 19:17 Excel: 45277 of 54617 colleges visited
+24 Dec 19:21 Excel: 46587 of 54617 colleges visited
+24 Dec 19:25 Excel: 47659 of 54617 colleges visited
+24 Dec 19:28 Excel: 48710 of 54617 colleges visited
+24 Dec 22:38 stage 1: starting or resuming part 0
+24 Dec 22:58 workflow started, stage 1: normal read
+24 Dec 22:58 stage 1: starting or resuming part 0
+24 Dec 23:00 Excel: 49577 of 54617 colleges visited
+24 Dec 23:05 workflow started, stage 1: normal read
+24 Dec 23:05 stage 1: starting or resuming part 0
+24 Dec 23:06 Excel: 49577 of 54617 colleges visited
+24 Dec 23:43 Excel: 49807 of 54617 colleges visited
+24 Dec 23:51 workflow started, stage 1: normal read
+24 Dec 23:51 stage 1: starting or resuming part 0
+24 Dec 23:52 Excel: 49807 of 54617 colleges visited
+24 Dec 23:53 stage 1 complete
+24 Dec 23:53 stage 2: retrying 17976 colleges
+24 Dec 23:56 Excel: 50307 of 54617 colleges visited
+25 Dec 00:00 Excel: 50307 of 54617 colleges visited
+25 Dec 00:03 Excel: 50307 of 54617 colleges visited
+25 Dec 00:06 Excel: 50307 of 54617 colleges visited
+25 Dec 00:09 Excel: 50307 of 54617 colleges visited
+25 Dec 00:12 Excel: 50307 of 54617 colleges visited
+25 Dec 00:15 Excel: 50307 of 54617 colleges visited
+25 Dec 00:18 Excel: 50307 of 54617 colleges visited
+25 Dec 00:21 Excel: 50307 of 54617 colleges visited
+25 Dec 00:25 Excel: 50307 of 54617 colleges visited
+25 Dec 00:27 stage 2: 219 of 17976 opened this time
+25 Dec 00:27 re-reading the saved pages with the latest rules
+25 Dec 00:28 Excel: 50307 of 54617 colleges visited
+25 Dec 23:00 Excel: 50307 of 54617 colleges visited
+25 Dec 23:06 done
+25 Dec 23:06 stage 3: opening missed sites in Chrome
+25 Dec 23:06 stage 3: finished 354, 0 now have a contact, 2s

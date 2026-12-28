@@ -1,0 +1,61 @@
+shard 1/2: 24724 colleges on 21746 sites to do, 316 already done
+13:18 6/24724 done, 1 with contact, 42/min
+13:19 75/24724 done, 33 with contact, 65/min
+encoding error : input conversion failed due to input error, bytes 0x9D 0x20 0x66 0x6F
+encoding error : input conversion failed due to input error, bytes 0x9D 0x20 0x66 0x6F
+encoding error : input conversion failed due to input error, bytes 0x9D 0x20 0x66 0x6F
+13:20 149/24724 done, 85 with contact, 69/min
+13:21 223/24724 done, 126 with contact, 70/min
+13:22 300/24724 done, 169 with contact, 71/min
+13:23 380/24724 done, 222 with contact, 72/min
+13:24 473/24724 done, 270 with contact, 75/min
+13:25 557/24724 done, 315 with contact, 76/min
+13:26 640/24724 done, 374 with contact, 77/min
+13:27 732/24724 done, 427 with contact, 78/min
+13:28 803/24724 done, 471 with contact, 77/min
+13:29 884/24724 done, 522 with contact, 77/min
+13:30 969/24724 done, 572 with contact, 78/min
+13:31 1061/24724 done, 632 with contact, 79/min
+13:32 1140/24724 done, 676 with contact, 79/min
+13:33 1228/24724 done, 728 with contact, 79/min
+13:34 1320/24724 done, 786 with contact, 80/min
+13:35 1410/24724 done, 846 with contact, 80/min
+13:36 1493/24724 done, 898 with contact, 80/min
+13:37 1646/24724 done, 982 with contact, 84/min
+13:38 1767/24724 done, 1045 with contact, 86/min
+13:39 1892/24724 done, 1113 with contact, 88/min
+13:40 2023/24724 done, 1185 with contact, 89/min
+13:41 2128/24724 done, 1246 with contact, 90/min
+13:42 2240/24724 done, 1323 with contact, 91/min
+13:43 2351/24724 done, 1393 with contact, 92/min
+13:44 2463/24724 done, 1464 with contact, 92/min
+13:45 2562/24724 done, 1529 with contact, 93/min
+13:46 2659/24724 done, 1593 with contact, 93/min
+13:47 2772/24724 done, 1672 with contact, 93/min
+13:48 2888/24724 done, 1743 with contact, 94/min
+13:49 3053/24724 done, 1818 with contact, 96/min
+13:50 3201/24724 done, 1876 with contact, 98/min
+13:51 3316/24724 done, 1924 with contact, 98/min
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xAE 0xA8
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xAE 0xA8
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xAE 0xA8
+13:52 3467/24724 done, 2002 with contact, 100/min
+13:53 3603/24724 done, 2065 with contact, 101/min
+13:54 3748/24724 done, 2124 with contact, 102/min
+encoding error : input conversion failed due to input error, bytes 0x80 0x20 0xE0 0xA6
+encoding error : input conversion failed due to input error, bytes 0x80 0x20 0xE0 0xA6
+encoding error : input conversion failed due to input error, bytes 0x80 0x20 0xE0 0xA6
+13:55 3920/24724 done, 2194 with contact, 104/min
+13:56 4067/24724 done, 2256 with contact, 105/min
+13:57 4245/24724 done, 2330 with contact, 107/min
+13:58 4395/24724 done, 2396 with contact, 108/min
+13:59 4554/24724 done, 2462 with contact, 109/min
+14:00 4700/24724 done, 2531 with contact, 110/min
+14:01 4884/24724 done, 2617 with contact, 111/min
+14:02 5039/24724 done, 2677 with contact, 112/min
+14:03 5175/24724 done, 2742 with contact, 113/min
+14:04 5258/24724 done, 2779 with contact, 112/min
+14:05 5343/24724 done, 2810 with contact, 112/min
+14:07 5362/24724 done, 2820 with contact, 109/min
+14:08 5402/24724 done, 2828 with contact, 108/min
+14:09 5477/24724 done, 2860 with contact, 107/min

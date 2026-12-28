@@ -1,0 +1,333 @@
+shard 1/2: 24910 colleges on 21914 sites, 0 already done
+14:29 26/24910 done, 26/min
+14:30 64/24910 done, 32/min
+14:31 101/24910 done, 33/min
+14:32 199/24910 done, 49/min
+encoding error : input conversion failed due to input error, bytes 0x9D 0x20 0x66 0x6F
+encoding error : input conversion failed due to input error, bytes 0x9D 0x20 0x66 0x6F
+encoding error : input conversion failed due to input error, bytes 0x9D 0x20 0x66 0x6F
+14:33 285/24910 done, 57/min
+14:34 377/24910 done, 62/min
+14:36 455/24910 done, 64/min
+14:37 529/24910 done, 66/min
+14:38 610/24910 done, 67/min
+14:39 679/24910 done, 67/min
+14:40 734/24910 done, 66/min
+14:41 794/24910 done, 65/min
+14:42 845/24910 done, 64/min
+14:43 887/24910 done, 62/min
+14:44 930/24910 done, 61/min
+14:45 1024/24910 done, 63/min
+14:46 1091/24910 done, 63/min
+14:47 1176/24910 done, 64/min
+14:48 1253/24910 done, 65/min
+14:49 1336/24910 done, 66/min
+14:50 1387/24910 done, 65/min
+14:51 1453/24910 done, 65/min
+14:52 1509/24910 done, 64/min
+encoding error : input conversion failed due to input error, bytes 0x90 0x0A 0x24 0x31
+encoding error : input conversion failed due to input error, bytes 0x90 0x0A 0x24 0x31
+14:53 1558/24910 done, 64/min
+14:54 1638/24910 done, 64/min
+14:55 1730/24910 done, 65/min
+14:56 1797/24910 done, 65/min
+14:57 1866/24910 done, 65/min
+14:58 1960/24910 done, 66/min
+14:59 2037/24910 done, 66/min
+15:00 2115/24910 done, 67/min
+15:01 2191/24910 done, 67/min
+15:02 2258/24910 done, 67/min
+15:03 2295/24910 done, 66/min
+15:04 2336/24910 done, 65/min
+15:05 2377/24910 done, 65/min
+15:06 2430/24910 done, 64/min
+15:07 2461/24910 done, 63/min
+15:08 2518/24910 done, 63/min
+15:10 2574/24910 done, 63/min
+15:11 2606/24910 done, 62/min
+15:12 2617/24910 done, 61/min
+15:13 2633/24910 done, 60/min
+15:14 2677/24910 done, 59/min
+15:15 2703/24910 done, 58/min
+15:16 2727/24910 done, 57/min
+15:17 2745/24910 done, 56/min
+15:18 2764/24910 done, 55/min
+15:19 2795/24910 done, 55/min
+15:20 2810/24910 done, 54/min
+15:21 2860/24910 done, 54/min
+15:22 2893/24910 done, 54/min
+15:24 2950/24910 done, 54/min
+15:25 2987/24910 done, 53/min
+15:26 3043/24910 done, 53/min
+15:27 3069/24910 done, 53/min
+15:28 3106/24910 done, 52/min
+15:29 3152/24910 done, 52/min
+15:30 3203/24910 done, 52/min
+15:31 3240/24910 done, 52/min
+15:32 3285/24910 done, 52/min
+15:33 3321/24910 done, 51/min
+15:34 3409/24910 done, 52/min
+15:35 3447/24910 done, 52/min
+15:36 3496/24910 done, 52/min
+15:37 3528/24910 done, 51/min
+15:38 3566/24910 done, 51/min
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xAE 0xA8
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xAE 0xA8
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xAE 0xA8
+15:39 3635/24910 done, 51/min
+15:40 3695/24910 done, 52/min
+15:41 3759/24910 done, 52/min
+15:42 3811/24910 done, 52/min
+15:43 3888/24910 done, 52/min
+15:44 3934/24910 done, 52/min
+15:45 3995/24910 done, 52/min
+encoding error : input conversion failed due to input error, bytes 0x80 0x20 0xE0 0xA6
+encoding error : input conversion failed due to input error, bytes 0x80 0x20 0xE0 0xA6
+encoding error : input conversion failed due to input error, bytes 0x80 0x20 0xE0 0xA6
+15:46 4088/24910 done, 52/min
+15:47 4162/24910 done, 53/min
+15:49 4245/24910 done, 53/min
+15:50 4301/24910 done, 53/min
+15:51 4366/24910 done, 53/min
+15:52 4406/24910 done, 53/min
+15:53 4440/24910 done, 53/min
+15:54 4458/24910 done, 52/min
+15:55 4511/24910 done, 52/min
+15:56 4597/24910 done, 53/min
+15:57 4685/24910 done, 53/min
+15:58 4779/24910 done, 54/min
+15:59 4885/24910 done, 54/min
+16:00 4978/24910 done, 55/min
+16:01 5047/24910 done, 55/min
+16:02 5162/24910 done, 55/min
+16:03 5259/24910 done, 56/min
+16:04 5353/24910 done, 56/min
+16:05 5411/24910 done, 56/min
+16:06 5467/24910 done, 56/min
+16:07 5568/24910 done, 57/min
+16:08 5657/24910 done, 57/min
+16:09 5743/24910 done, 57/min
+16:10 5815/24910 done, 57/min
+encoding error : input conversion failed due to input error, bytes 0x81 0x0D 0x0A 0x26
+encoding error : input conversion failed due to input error, bytes 0x81 0x0D 0x0A 0x26
+encoding error : input conversion failed due to input error, bytes 0x81 0x0D 0x0A 0x26
+encoding error : input conversion failed due to input error, bytes 0x9D 0xBE 0x78 0x55
+encoding error : input conversion failed due to input error, bytes 0x9D 0xBE 0x78 0x55
+encoding error : input conversion failed due to input error, bytes 0x9D 0xBE 0x78 0x55
+16:11 5880/24910 done, 57/min
+16:12 5941/24910 done, 57/min
+16:13 5968/24910 done, 57/min
+16:14 6029/24910 done, 57/min
+16:15 6120/24910 done, 57/min
+16:16 6191/24910 done, 57/min
+16:17 6248/24910 done, 57/min
+16:18 6320/24910 done, 58/min
+16:19 6371/24910 done, 58/min
+16:20 6427/24910 done, 57/min
+16:21 6499/24910 done, 58/min
+16:22 6557/24910 done, 58/min
+16:23 6681/24910 done, 58/min
+16:24 6761/24910 done, 58/min
+16:25 6797/24910 done, 58/min
+16:26 6816/24910 done, 58/min
+16:27 6887/24910 done, 58/min
+16:28 6940/24910 done, 58/min
+16:30 6958/24910 done, 57/min
+16:31 6973/24910 done, 57/min
+16:32 7006/24910 done, 57/min
+16:33 7032/24910 done, 57/min
+16:34 7111/24910 done, 57/min
+16:35 7147/24910 done, 56/min
+16:36 7204/24910 done, 56/min
+encoding error : input conversion failed due to input error, bytes 0x9D 0x2C 0xB2 0x0D
+encoding error : input conversion failed due to input error, bytes 0x9D 0x2C 0xB2 0x0D
+16:37 7271/24910 done, 57/min
+16:38 7375/24910 done, 57/min
+encoding error : input conversion failed due to input error, bytes 0x90 0x58 0x59 0x5A
+encoding error : input conversion failed due to input error, bytes 0x90 0x58 0x59 0x5A
+16:40 7405/24910 done, 56/min
+16:41 7466/24910 done, 56/min
+16:42 7502/24910 done, 56/min
+16:43 7540/24910 done, 56/min
+16:44 7567/24910 done, 56/min
+16:45 7642/24910 done, 56/min
+16:46 7679/24910 done, 56/min
+16:47 7730/24910 done, 56/min
+16:48 7773/24910 done, 56/min
+16:49 7820/24910 done, 56/min
+16:50 7872/24910 done, 56/min
+16:51 7927/24910 done, 56/min
+finished 7930/24910 in 8564s
+shard 1/2: 16980 colleges on 15032 sites, 7930 already done
+16:57 166/16980 done, 166/min
+16:58 327/16980 done, 161/min
+16:59 520/16980 done, 171/min
+17:00 690/16980 done, 170/min
+17:01 806/16980 done, 159/min
+encoding error : input conversion failed due to input error, bytes 0x9D 0x3C 0x2F 0x73
+encoding error : input conversion failed due to input error, bytes 0x9D 0x3C 0x2F 0x73
+encoding error : input conversion failed due to input error, bytes 0x9D 0x3C 0x2F 0x73
+17:02 949/16980 done, 156/min
+encoding error : input conversion failed due to input error, bytes 0x95 0x20 0xE0 0xA4
+encoding error : input conversion failed due to input error, bytes 0x95 0x20 0xE0 0xA4
+encoding error : input conversion failed due to input error, bytes 0x95 0x20 0xE0 0xA4
+17:03 1071/16980 done, 151/min
+17:04 1224/16980 done, 151/min
+17:05 1338/16980 done, 146/min
+17:06 1443/16980 done, 142/min
+17:07 1574/16980 done, 141/min
+encoding error : input conversion failed due to input error, bytes 0x9D 0xBA 0x0A 0x48
+encoding error : input conversion failed due to input error, bytes 0x9D 0xBA 0x0A 0x48
+17:08 1731/16980 done, 142/min
+17:09 1949/16980 done, 148/min
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xA4 0xB0
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xA4 0xB0
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xA4 0xB0
+17:10 2112/16980 done, 149/min
+17:11 2284/16980 done, 150/min
+17:12 2436/16980 done, 150/min
+17:13 2594/16980 done, 150/min
+17:14 2752/16980 done, 150/min
+17:15 2987/16980 done, 155/min
+17:16 3169/16980 done, 156/min
+encoding error : input conversion failed due to input error, bytes 0xA7 0x88 0xE0 0xA6
+encoding error : input conversion failed due to input error, bytes 0xA7 0x88 0xE0 0xA6
+encoding error : input conversion failed due to input error, bytes 0xA7 0x88 0xE0 0xA6
+17:17 3194/16980 done, 149/min
+17:18 3211/16980 done, 143/min
+17:19 3262/16980 done, 139/min
+17:20 3373/16980 done, 138/min
+17:21 3488/16980 done, 137/min
+17:22 3597/16980 done, 136/min
+17:23 3762/16980 done, 137/min
+17:24 3961/16980 done, 139/min
+17:25 4094/16980 done, 139/min
+17:26 4242/16980 done, 139/min
+17:28 4329/16980 done, 136/min
+17:29 4332/16980 done, 130/min
+17:30 4333/16980 done, 126/min
+17:33 4335/16980 done, 118/min
+17:34 4360/16980 done, 115/min
+17:35 4377/16980 done, 112/min
+17:37 4380/16980 done, 107/min
+17:39 4382/16980 done, 103/min
+17:40 4383/16980 done, 100/min
+17:41 4387/16980 done, 96/min
+17:43 4392/16980 done, 92/min
+17:48 4393/16980 done, 84/min
+17:49 4400/16980 done, 83/min
+shard 1/2: 12580 colleges on 11043 sites, 12330 already done
+17:52 60/12580 done, 56/min
+17:53 118/12580 done, 50/min
+17:54 149/12580 done, 44/min
+17:55 222/12580 done, 50/min
+17:56 231/12580 done, 42/min
+17:58 236/12580 done, 33/min
+17:59 240/12580 done, 29/min
+18:00 247/12580 done, 27/min
+shard 1/2: 12332 colleges on 10809 sites, 12578 already done
+18:17 114/12332 done, 111/min
+18:18 245/12332 done, 120/min
+18:19 430/12332 done, 141/min
+18:20 635/12332 done, 157/min
+18:21 806/12332 done, 159/min
+18:22 925/12332 done, 152/min
+18:23 1261/12332 done, 178/min
+18:24 1414/12332 done, 175/min
+18:25 1581/12332 done, 174/min
+18:26 1763/12332 done, 174/min
+18:27 1924/12332 done, 173/min
+18:28 2110/12332 done, 174/min
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xA4 0xB0
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xA4 0xB0
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xA4 0xB0
+18:29 2246/12332 done, 171/min
+18:30 2435/12332 done, 172/min
+18:31 2626/12332 done, 173/min
+18:32 2836/12332 done, 175/min
+18:33 3017/12332 done, 176/min
+18:34 3231/12332 done, 177/min
+18:35 3402/12332 done, 177/min
+18:36 3599/12332 done, 178/min
+18:37 3772/12332 done, 178/min
+18:38 3938/12332 done, 177/min
+encoding error : input conversion failed due to input error, bytes 0xE0 0xA4 0xAC 0xE0
+encoding error : input conversion failed due to input error, bytes 0xE0 0xA4 0xAC 0xE0
+encoding error : input conversion failed due to input error, bytes 0xE0 0xA4 0xAC 0xE0
+18:39 4158/12332 done, 179/min
+18:40 4443/12332 done, 183/min
+18:41 4639/12332 done, 184/min
+encoding error : input conversion failed due to input error, bytes 0xC2 0xA9 0x20 0x32
+encoding error : input conversion failed due to input error, bytes 0xC2 0xA9 0x20 0x32
+encoding error : input conversion failed due to input error, bytes 0xC2 0xA9 0x20 0x32
+18:42 4827/12332 done, 184/min
+18:43 5038/12332 done, 185/min
+18:44 5222/12332 done, 185/min
+18:45 5397/12332 done, 184/min
+18:46 5620/12332 done, 186/min
+18:47 5819/12332 done, 186/min
+18:48 5994/12332 done, 186/min
+18:49 6170/12332 done, 185/min
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xA4 0xA8
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xA4 0xA8
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xA4 0xA8
+18:50 6385/12332 done, 186/min
+18:51 6595/12332 done, 187/min
+18:52 6792/12332 done, 187/min
+18:53 7031/12332 done, 188/min
+18:54 7183/12332 done, 187/min
+18:55 7399/12332 done, 188/min
+18:56 7530/12332 done, 187/min
+18:57 7702/12332 done, 186/min
+encoding error : input conversion failed due to input error, bytes 0x8D 0xC1 0x6A 0xC3
+encoding error : input conversion failed due to input error, bytes 0x8D 0xC1 0x6A 0xC3
+18:58 7925/12332 done, 187/min
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xA4 0x9A
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xA4 0x9A
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xA4 0x9A
+18:59 8106/12332 done, 187/min
+encoding error : input conversion failed due to input error, bytes 0x90 0x71 0x6F 0x00
+encoding error : input conversion failed due to input error, bytes 0x90 0x71 0x6F 0x00
+19:00 8287/12332 done, 187/min
+19:01 8406/12332 done, 185/min
+19:02 8537/12332 done, 184/min
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xA4 0xB5
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xA4 0xB5
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xA4 0xB5
+19:03 8720/12332 done, 184/min
+19:04 8821/12332 done, 182/min
+19:05 8968/12332 done, 181/min
+19:06 9107/12332 done, 180/min
+19:07 9258/12332 done, 180/min
+19:08 9396/12332 done, 179/min
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xA4 0xB0
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xA4 0xB0
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xA4 0xB0
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xA4 0xB0
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xA4 0xB0
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xA4 0xB0
+19:09 9553/12332 done, 178/min
+19:10 9714/12332 done, 178/min
+19:11 9854/12332 done, 177/min
+19:12 10022/12332 done, 177/min
+19:13 10186/12332 done, 177/min
+19:14 10430/12332 done, 178/min
+19:15 10565/12332 done, 177/min
+19:16 10717/12332 done, 177/min
+19:17 10874/12332 done, 177/min
+19:18 11067/12332 done, 177/min
+19:19 11187/12332 done, 176/min
+19:20 11365/12332 done, 176/min
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xA6 0xAF
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xA6 0xAF
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xA6 0xAF
+19:21 11534/12332 done, 176/min
+19:22 11717/12332 done, 176/min
+19:23 11878/12332 done, 176/min
+19:24 12032/12332 done, 175/min
+19:25 12177/12332 done, 175/min
+encoding error : input conversion failed due to input error, bytes 0x8D 0x56 0x01 0x52
+encoding error : input conversion failed due to input error, bytes 0x8D 0x56 0x01 0x52
+19:26 12311/12332 done, 174/min
+19:29 12332/12332 done, 169/min
+finished 12332/12332 in 4390s
